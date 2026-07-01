@@ -1,0 +1,38 @@
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.8 MB/512 MB - admin > Start upgrade from 0.0.0
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_emails] => Created table `8xL_defaultnewsletter_emails`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_sent] => Created table `8xL_defaultnewsletter_sent`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.2 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter] => Created table `8xL_defaultnewsletter`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_user_logs] => Created table `8xL_defaultnewsletter_user_logs`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_user_meta] => Created table `8xL_defaultnewsletter_user_meta`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_stats] => Created table `8xL_defaultnewsletter_stats`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.1 MB/512 MB - admin > Array
+(
+    [8xL_defaultnewsletter_logs] => Created table `8xL_defaultnewsletter_logs`
+)
+
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.2 MB/512 MB - admin > Backing up options of 0.0.0
+08-05-2026 04:24:14 - INFO  - 9.2.5 - 4983 - 134.2 MB/512 MB - admin > End

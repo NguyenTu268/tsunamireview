@@ -1,0 +1,204 @@
+/* ============================================================
+   Post Hover Section — phs-style.css
+   Enqueue via functions.php:
+   wp_enqueue_style('phs-style', get_template_directory_uri() . '/phs-style.css');
+   ============================================================ */
+
+.phs-section {
+    background: #f5f0ea;
+    padding: 4rem 2rem;
+}
+
+.phs-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 480px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+/* ── LEFT COL ── */
+.phs-posts {
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    list-style: none;
+}
+
+.phs-item {
+    padding: 1.25rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    outline: none;
+}
+
+.phs-item:hover,
+.phs-item:focus-visible,
+.phs-item.is-active {
+    background: #ffffff;
+}
+
+.phs-divider {
+    border: none;
+    border-top: 0.5px solid rgba(0,0,0,0.1);
+    margin: 0 1rem;
+}
+
+/* Category pill — unified style cho tất cả category */
+.phs-cat {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-bottom: 8px;
+    letter-spacing: 0.02em;
+    background: #e8e3dc;
+    color: #5a5248;
+}
+
+/* Title */
+.phs-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.45;
+    margin-bottom: 10px;
+}
+
+.phs-title a {
+    color: #1a1a1a;
+    text-decoration: none;
+}
+
+.phs-title a:hover {
+    text-decoration: underline;
+}
+
+/* Meta */
+.phs-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 11px;
+    color: #888;
+}
+
+.phs-meta__date,
+.phs-meta__comments {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Footer */
+.phs-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 0.5px solid rgba(0,0,0,0.08);
+}
+
+.phs-author {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 11px;
+    color: #888;
+}
+
+.phs-author__avatar {
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+}
+
+.phs-details {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    color: #888;
+    text-decoration: none;
+}
+
+.phs-details:hover {
+    color: #333;
+}
+
+/* ── RIGHT COL ── */
+.phs-image-col {
+    position: relative;
+    overflow: hidden;
+    background: #e5e0d8;
+    min-height: 380px;
+}
+
+.phs-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.phs-slide.is-visible {
+    opacity: 1;
+}
+
+.phs-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.phs-slide__placeholder {
+    width: 100%;
+    height: 100%;
+    background: #d0cbc2;
+}
+
+.phs-slide__caption {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    font-size: 11px;
+    color: #fff;
+    background: rgba(0,0,0,0.35);
+    padding: 5px 12px;
+    border-radius: 8px;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .phs-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .phs-image-col {
+        min-height: 260px;
+        order: -1;
+    }
+
+    .phs-slide {
+        position: relative;
+        display: none;
+    }
+
+    .phs-slide.is-visible {
+        display: block;
+        opacity: 1;
+    }
+}

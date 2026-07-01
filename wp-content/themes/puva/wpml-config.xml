@@ -1,0 +1,57 @@
+<wpml-config>
+    <admin-texts>
+        <key name="puva_opt">
+        	<key name="puva_enable_rtl" />
+            <key name="loading_text" />
+            <key name="search_placeholder_text" />
+            <key name="header_login" />
+            <key name="header_user_login" />
+            <key name="header_button" />
+            <key name="modal_gallery" />
+            <key name="modal_contact" />
+            <key name="modal_contact_link" />
+            <key name="modal_or" />
+            <key name="modal_email" />
+            <key name="modal_email_link" />
+            <key name="follow_text" />
+            <key name="login_title" />
+            <key name="login_un_placeholder" />
+            <key name="login_pw_placeholder" />
+            <key name="login_btn_title" />
+            <key name="login_bottom_title" />
+            <key name="login_bottom_link" />
+            <key name="register_title" />
+            <key name="register_un_placeholder" />
+            <key name="register_email_placeholder" />
+            <key name="register_pw_placeholder" />
+            <key name="register_pw2_place" />
+            <key name="register_btn_title" />
+            <key name="register_bottom_title" />
+            <key name="register_bottom_link" />
+            <key name="team_permalink" />
+            <key name="page_layout_permalink" />
+            <key name="post_read_more" />
+            <key name="blog_title" />
+            <key name="post_pros_text" />
+            <key name="post_cons_text" />
+            <key name="submit_post_btn" />
+            <key name="preview_post_btn" />
+            <key name="updated_message_btn" />
+            <key name="puva_acc_text" />
+            <key name="user_pending_article" />
+            <key name="user_publish_article" />
+            <key name="enable_social_share_title" />
+            <key name="useful_link_title" />
+            <key name="download_apps_title" />
+            <key name="google_play_top_title" />
+            <key name="google_play_title" />
+            <key name="apple_store_top_title" />
+            <key name="apple_store_title" />
+            <key name="footer_copyright_text" />
+            <key name="footer_follow_us_text" />
+            <key name="content_not_found" />
+            <key name="long_content_not_found" />
+            <key name="button_not_found" />
+        </key>
+    </admin-texts>
+</wpml-config>

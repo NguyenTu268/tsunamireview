@@ -1,0 +1,20 @@
+# WordPress secrets — never commit
+wp-config.php
+
+# Logs (may contain PII / stack traces)
+error_log
+wp-content/debug.log
+debug_log.txt
+
+# Uploaded media (large binary content, not source code)
+wp-content/uploads/
+
+# Caches / generated artifacts
+wp-content/cache/
+wp-content/wp-rocket-config/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
